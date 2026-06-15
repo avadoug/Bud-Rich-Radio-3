@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bud Rich Radio | Growing Knowledge, Not Just Weed</title>
+  <meta name="description" content="Bud Rich Radio is a cannabis education and culture broadcast built around real growers, real talk, and real cultivation experience." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="age-gate" id="ageGate" aria-modal="true" role="dialog">
+    <div class="gate-card">
+      <p class="kicker">Bud Rich Radio</p>
+      <h1>Adults only. Knowledge first.</h1>
+      <p>This site discusses cannabis cultivation and culture. Enter only if you are 21+ or legally permitted in your location.</p>
+      <div class="gate-actions">
+        <button id="enterSite">I am 21+ / legally permitted</button>
+        <a href="https://www.google.com" rel="nofollow">Leave</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="masthead">
+    <div class="paper-topline">
+      <span>Vol. 1 • The Grow Room Edition</span>
+      <span>Real growers. Real talk. Real cannabis.</span>
+      <span>No mids. No myths.</span>
+    </div>
+    <div class="brand-row">
+      <div class="brand-mark">BRR</div>
+      <div>
+        <h1>Bud Rich Radio</h1>
+        <p>Growing knowledge, not just weed.</p>
+      </div>
+      <div class="on-air-badge"><span></span> ON AIR</div>
+    </div>
+    <nav class="paper-tabs" aria-label="Main newspaper pages">
+      <button class="tab active" data-page="front">Front Page</button>
+      <button class="tab" data-page="broadcast">Broadcast</button>
+      <button class="tab" data-page="educate">Education</button>
+      <button class="tab" data-page="archive">Archive Vault</button>
+      <button class="tab" data-page="manifesto">Bud Rich</button>
+      <button class="tab" data-page="moderator">Moderator Booth</button>
+      <button class="tab" data-page="contact">Join</button>
+    </nav>
+  </header>
+
+  <main class="newspaper-shell" id="newspaperShell">
+    <section class="paper-page active" id="front" aria-labelledby="front-title">
+      <div class="page-grid front-grid">
+        <article class="lead-story ink-block">
+          <p class="section-label">The Daily Cultivator</p>
+          <h2 id="front-title">Cannabis education without the hype circus.</h2>
+          <p class="dek">Bud Rich Radio broadcasts grow-room conversations for home growers, hash makers, and curious minds who want better weed instead of louder opinions.</p>
+          <div class="hero-image-wrap">
+            <img src="assets/studio-hero.png" alt="Bud Rich Radio podcast studio in a cannabis grow-room setting" />
+          </div>
+        </article>
+        <aside class="quote-card ink-block">
+          <h3>Today’s Banner Line</h3>
+          <p>From seed to smoke, no mids, no myths.</p>
+        </aside>
+        <article class="ink-block column-story">
+          <h3>What is Bud Rich?</h3>
+          <p>Bud Rich is the point where cannabis stops draining resources and starts creating them. The grow pays for itself, the jars are handled, and knowledge replaces waste.</p>
+        </article>
+        <article class="ink-block column-story">
+          <h3>The Show’s Spine</h3>
+          <p>Real cultivation, processing, culture, and common sense. Technical when it needs to be. Philosophical when it earns it. Never influencer fog machine nonsense.</p>
+        </article>
+        <article class="ink-block column-story">
+          <h3>Featured Series</h3>
+          <ul class="print-list">
+            <li>Grow Room Autopsies</li>
+            <li>Hash Bench Reports</li>
+            <li>No Mids Myth Court</li>
+            <li>Bud Rich Bootcamp</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="paper-page" id="broadcast" aria-labelledby="broadcast-title">
+      <div class="page-grid broadcast-grid">
+        <article class="ink-block wide">
+          <p class="section-label">Live Desk</p>
+          <h2 id="broadcast-title">Broadcast room built for live shows, premieres, and the “Man in the Box.”</h2>
+          <p class="dek">Embed StreamYard, YouTube Live, Twitch, Vimeo, or a self-hosted player here. The design gives the host, remote guest, moderator, chat, and show notes their own clean places to breathe.</p>
+          <div class="broadcast-stage">
+            <div class="player-frame">
+              <div class="scanlines"></div>
+              <div class="fake-live"><span></span> LIVE BROADCAST WINDOW</div>
+              <p>Drop your embed code here.</p>
+              <code>&lt;iframe src="YOUR_STREAM_URL"&gt;&lt;/iframe&gt;</code>
+            </div>
+            <aside class="live-sidebar">
+              <h3>Run of Show</h3>
+              <ol>
+                <li>Cold open</li>
+                <li>Guest intro</li>
+                <li>Main grow topic</li>
+                <li>Audience questions</li>
+                <li>Clip-worthy takeaway</li>
+              </ol>
+            </aside>
+          </div>
+        </article>
+        <article class="ink-block">
+          <h3>Upload After Broadcast</h3>
+          <p>For production, connect this panel to Cloudflare R2, Backblaze B2, S3, Supabase Storage, or Google Drive. Store audio, video, captions, thumbnails, transcripts, and show notes.</p>
+        </article>
+        <article class="ink-block">
+          <h3>Broadcast Formats</h3>
+          <p>Solo host, one-on-one interview, two-host guest episode, panel, roundtable, and scheduled radio blocks. Each format keeps a lead host and lead moderator rhythm.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="paper-page" id="educate" aria-labelledby="educate-title">
+      <div class="page-grid education-grid">
+        <article class="ink-block wide">
+          <p class="section-label">The Public Education Desk</p>
+          <h2 id="educate-title">Cannabis literacy for people tired of half-truths.</h2>
+          <p class="dek">A modular learning library for articles, show companion guides, downloadable PDFs, cultivar notes, processing explainers, and “myth versus reality” pieces.</p>
+        </article>
+        <article class="lesson-card ink-block">
+          <span>Lesson 01</span>
+          <h3>Seed → Plant → Harvest → Jar</h3>
+          <p>Teach the lifecycle in practical terms: decision points, hidden costs, quality controls, and why good weed comes from good decisions made early.</p>
+        </article>
+        <article class="lesson-card ink-block">
+          <span>Lesson 02</span>
+          <h3>No Mids Myth Court</h3>
+          <p>Put bro-science on trial. Each article gets a claim, what growers believe, what actually happens, and how to test it in the room.</p>
+        </article>
+        <article class="lesson-card ink-block">
+          <span>Lesson 03</span>
+          <h3>Hash Bench</h3>
+          <p>Processing literacy: resin maturity, material handling, wash behavior, press notes, curing, storage, and why input quality runs the whole courtroom.</p>
+        </article>
+        <article class="lesson-card ink-block">
+          <span>Lesson 04</span>
+          <h3>Grower Economics</h3>
+          <p>Track cost per gram, electricity, media, amendments, equipment payoff, and how home cultivation shifts cannabis from expense to asset.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="paper-page" id="archive" aria-labelledby="archive-title">
+      <div class="page-grid archive-grid">
+        <article class="ink-block wide">
+          <p class="section-label">The Archive Vault</p>
+          <h2 id="archive-title">Store the show like a library, not a junk drawer.</h2>
+          <p class="dek">This prototype includes a local episode ledger. In production, use a real database for searchable show metadata and object storage for media files.</p>
+          <form class="archive-form" id="episodeForm">
+            <label>Episode title <input name="title" placeholder="Example: Why Plants Stretch" required /></label>
+            <label>Guest <input name="guest" placeholder="Guest / panel" /></label>
+            <label>Topic <input name="topic" placeholder="Cultivation, hash, culture..." /></label>
+            <label>Media URL <input name="url" placeholder="YouTube, R2, podcast URL..." /></label>
+            <button type="submit">Add to Local Archive</button>
+          </form>
+        </article>
+        <article class="ink-block archive-output wide">
+          <h3>Episode Ledger</h3>
+          <div id="episodeList" class="episode-list"></div>
+        </article>
+        <article class="ink-block">
+          <h3>Real Storage Stack</h3>
+          <ul class="print-list">
+            <li>Neon or Supabase Postgres for episode data</li>
+            <li>Cloudflare R2 or Backblaze B2 for media</li>
+            <li>Vercel for website hosting</li>
+            <li>Transcripts indexed for search</li>
+          </ul>
+        </article>
+        <article class="ink-block">
+          <h3>Data Types</h3>
+          <p>Episodes, guests, clips, transcripts, thumbnails, article drafts, sponsor reads, run sheets, moderator notes, show tags, and downloadable education files.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="paper-page" id="manifesto" aria-labelledby="manifesto-title">
+      <div class="page-grid manifesto-grid">
+        <article class="ink-block wide manifesto-lead">
+          <p class="section-label">The Bud Rich Manifesto</p>
+          <h2 id="manifesto-title">Abundance through knowledge. Quality through experience.</h2>
+          <p>Being Bud Rich is not flexing jars. It is knowing the plant well enough that it gives back: lower waste, better decisions, better cannabis, and a grower who moves with patience instead of panic.</p>
+        </article>
+        <article class="ink-block split-list">
+          <h3>Bud Rich Is</h3>
+          <ul>
+            <li>Understanding the plant</li>
+            <li>Growing with intention</li>
+            <li>Valuing quality over quantity</li>
+            <li>Letting experience beat ego</li>
+            <li>Teaching the next grower correctly</li>
+          </ul>
+        </article>
+        <article class="ink-block split-list danger">
+          <h3>Bud Rich Is Not</h3>
+          <ul>
+            <li>Chasing THC numbers blindly</li>
+            <li>Buying hype strains as religion</li>
+            <li>Hoarding mids</li>
+            <li>Flexing jars for attention</li>
+            <li>Pretending to know what you have not grown</li>
+          </ul>
+        </article>
+        <article class="ink-block wide pullquote">
+          <p>“When you know the plant, you stop wasting time. You stop chasing trends. You stop buying mids.”</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="paper-page" id="moderator" aria-labelledby="moderator-title">
+      <div class="page-grid mod-grid">
+        <article class="ink-block wide">
+          <p class="section-label">The Moderator Booth</p>
+          <h2 id="moderator-title">The calm hand on the wheel.</h2>
+          <p class="dek">This area turns the moderator SOP into a practical show-control page: pacing, visuals, audience clarity, clip notes, and private post-show feedback.</p>
+        </article>
+        <article class="ink-block">
+          <h3>Moderator Identity</h3>
+          <ul class="print-list">
+            <li>Director of visuals</li>
+            <li>Inquisitive audience proxy</li>
+            <li>Pacing manager</li>
+            <li>Conversation catalyst</li>
+            <li>Problem solver</li>
+          </ul>
+        </article>
+        <article class="ink-block">
+          <h3>Golden Rule</h3>
+          <p>The screen should always reflect the conversation’s focus. Whoever carries the point gets the light.</p>
+        </article>
+        <article class="ink-block">
+          <h3>Tactical Interruptions</h3>
+          <p>Brief, respectful, purpose-driven. Use them to clarify, stop drift, prevent overlap, rescue time, or make sure the audience catches the important part.</p>
+        </article>
+        <article class="ink-block wide">
+          <h3>Clip Log</h3>
+          <textarea id="clipLog" placeholder="Flag strong clips, timestamps, confusing moments, guest follow-ups..."></textarea>
+          <button id="saveClipLog">Save Notes Locally</button>
+        </article>
+      </div>
+    </section>
+
+    <section class="paper-page" id="contact" aria-labelledby="contact-title">
+      <div class="page-grid contact-grid">
+        <article class="ink-block wide">
+          <p class="section-label">Join the Airwaves</p>
+          <h2 id="contact-title">Bring growers, hash makers, and sharp listeners into the room.</h2>
+          <p class="dek">Use this page for newsletter signups, guest submissions, community links, sponsor inquiries, and show applications.</p>
+        </article>
+        <article class="ink-block">
+          <h3>Guest Pitch</h3>
+          <p>Invite experienced growers, hash makers, breeders, educators, homegrow advocates, and real operators with scars, receipts, and good stories.</p>
+          <a class="button-link" href="mailto:hello@budrichradio.com?subject=Bud%20Rich%20Radio%20Guest%20Pitch">Pitch a Guest</a>
+        </article>
+        <article class="ink-block">
+          <h3>Community</h3>
+          <p>Route people to Discord, YouTube, podcast platforms, education pages, and the archive without making the site feel like a link farm in a trench coat.</p>
+          <a class="button-link" href="#front" data-jump="front">Back to Front Page</a>
+        </article>
+        <article class="ink-block">
+          <h3>Newsletter</h3>
+          <form class="newsletter-form">
+            <label>Email <input type="email" placeholder="you@example.com" /></label>
+            <button type="button">Preview Signup</button>
+          </form>
+          <p class="tiny">Wire this to Beehiiv, Buttondown, Mailchimp, ConvertKit, or a custom endpoint.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Bud Rich Radio • Cultivation, culture, common sense • Built as a newspaper-style broadcast prototype.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
